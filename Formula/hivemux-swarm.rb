@@ -1,8 +1,8 @@
 class HivemuxSwarm < Formula
   desc "Run Claude Code's tests, builds, dev servers and Docker on whichever Mac has room"
   homepage "https://hivemux.dev"
-  url "https://github.com/hivemux/hivemux-swarm/archive/refs/tags/v0.1.4.tar.gz"
-  sha256 "217a21ed0565ce8424342ace9a58885005a0b910b8dce08bbfeae6dbf80cf95c"
+  url "https://github.com/hivemux/hivemux-swarm/archive/refs/tags/v0.1.5.tar.gz"
+  sha256 "e7d3f8266e07b3bbd6338d2700dbe604563b552172355c8adbe5c8509059402b"
   license "MIT"
   head "https://github.com/hivemux/hivemux-swarm.git", branch: "main"
 
